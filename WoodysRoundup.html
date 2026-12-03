@@ -1,1 +1,335 @@
-<!DOCTYPE html> <html lang="en"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1"> <title>Woody&rsquo;s Roundup</title> <style> :root {--sky: #2F8FD8;--sky-light: #7CC4F5;--navy: #0B2A4A;--yellow: #FFD21F;--red: #E5322D;--brown: #7A4A21;--cream: #FFF8E6; } * { box-sizing: border-box; margin: 0; padding: 0; } html { scroll-behavior: smooth; } body { font-family: "Trebuchet MS", "Segoe UI", Arial, sans-serif; Page 1 of 10      color: var(--navy);      background: #fff;      line-height: 1.6;    }    a { color: var(--sky); }    img, video { max-width: 100%; display: block; }    /* ---------- Header / Navigation ---------- */    header {      background: #fff;      border-bottom: 4px solid var(--yellow);      position: sticky;      top: 0;      z-index: 10;    }    .nav {      max-width: 1100px;      margin: 0 auto;      padding: 12px 20px;      display: flex;      align-items: center;      justify-content: space-between;      flex-wrap: wrap;      gap: 10px;    }    .brand { font-weight: 900; font-size: 1.3rem; text-decoration: none; color: var(--navy); }    .brand span { color: var(--red); }    .nav ul { list-style: none; display: flex; gap: 22px; flex-wrap: wrap; }    .nav ul a {      text-decoration: none;      color: var(--navy);      font-weight: 700;      font-size: .85rem;      letter-spacing: .06em;      text-transform: uppercase;    }    .nav ul a:hover { color: var(--red); }    /* ---------- Hero (blue sky and clouds wallpaper) ---------- */    .hero {      text-align: center;      color: #fff; Page 2 of 10      padding: 90px 20px 100px;      background:        radial-gradient(circle at 12% 28%, #fff 0 38px, transparent 39px),        radial-gradient(circle at 17% 24%, #fff 0 48px, transparent 49px),        radial-gradient(circle at 23% 29%, #fff 0 40px, transparent 41px),        radial-gradient(circle at 74% 66%, #fff 0 36px, transparent 37px),        radial-gradient(circle at 79% 61%, #fff 0 50px, transparent 51px),        radial-gradient(circle at 85% 67%, #fff 0 38px, transparent 39px),        linear-gradient(#2F8FD8, #7CC4F5);    }    .hero h1 {      font-size: clamp(2.4rem, 8vw, 4.8rem);      font-weight: 900;      color: var(--yellow);      text-shadow: 4px 4px 0 var(--brown);      line-height: 1.1;    }    .hero p { max-width: 640px; margin: 18px auto 28px; font-size: 1.15rem; text-shadow: 1px 1px 3px rgba(0,0,0,.35); }    .btn {      display: inline-block;      background: var(--red);      color: #fff;      padding: 12px 30px;      border-radius: 40px;      font-weight: 800;      text-decoration: none;      text-transform: uppercase;      letter-spacing: .06em;      margin: 5px;      border: 3px solid #fff;    }    .btn:hover { background: var(--brown); }    .btn.alt { background: var(--yellow); color: var(--navy); }    .btn.alt:hover { background: #fff; }    /* ---------- Sections ---------- */    .section { max-width: 1100px; margin: 0 auto; padding: 60px 20px; scrollmargin-top: 70px; }    h2 { font-size: 2rem; text-align: center; color: var(--navy); }    .rule { width: 80px; height: 5px; background: var(--red); margin: 8px auto 28px; border-radius: 3px; }    .intro { text-align: center; max-width: 700px; margin: 0 auto 30px; } Page 3 of 10    .band { background: var(--cream); }    /* ---------- Story cards ---------- */    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }    .card {      background: var(--cream);      border-top: 6px solid var(--yellow);      border-radius: 16px;      padding: 20px;      box-shadow: 0 3px 10px rgba(11,42,74,.12);    }    .card h3 { color: var(--brown); margin-bottom: 6px; }    .card .num { color: var(--red); font-weight: 900; }    /* ---------- Characters ---------- */    .chars { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 24px; }    .char { text-align: center; }    .photo {      aspect-ratio: 1 / 1;      border-radius: 50%;      overflow: hidden;      background: var(--sky-light);      border: 4px solid var(--yellow);    }    .photo img { width: 100%; height: 100%; object-fit: cover; }    .char h3 { margin-top: 10px; }    .char p { font-size: .9rem; }    /* ---------- Pictures ---------- */    .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }    .gallery figure { background: #fff; border-radius: 14px; overflow: hidden; box-shadow: 0 3px 10px rgba(11,42,74,.15); }    .gallery .thumb { aspect-ratio: 4 / 3; background: var(--sky-light); }    .gallery img { width: 100%; height: 100%; object-fit: cover; }    .gallery figcaption { padding: 10px 14px; font-weight: 700; }    /* ---------- Movies ---------- */    .videos { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }    .video-card { background: #fff; border-radius: 16px; overflow: hidden; Page 4 of 10box-shadow: 0 3px 12px rgba(11,42,74,.18); }    .video-card video { width: 100%; background: #000; }    .video-card .info { padding: 14px 18px 18px; }    .video-card h3 { color: var(--brown); }    .video-card a { font-weight: 700; }    /* ---------- Footer ---------- */    footer { background: var(--navy); color: #fff; text-align: center; padding: 30px 20px; }    footer a { color: var(--yellow); font-weight: 700; }    footer p { margin: 6px 0; font-size: .9rem; }  </style> </head> <body>  <!-- ============ HEADER ============ -->  <header>    <div class="nav">      <a class="brand" href="index.html">Woody&rsquo;s <span>Roundup</span> </a>      <ul>        <li><a href="#story">Story</a></li>        <li><a href="#characters">Characters</a></li>        <li><a href="#pictures">Pictures</a></li>        <li><a href="#movies">Movies</a></li>        <!-- Change ../index.html to the address of your main site's home page -->        <li><a href="../index.html">&larr; Main Site</a></li>      </ul>    </div>  </header>  <!-- ============ HERO ============ -->  <section class="hero">    <h1>Woody&rsquo;s Roundup</h1>    <p>Saddle up! Join Sheriff Woody, Jessie, Bullseye and the whole gang for a wild western adventure.</p>    <a class="btn" href="#movies">Watch the Movies</a>    <a class="btn alt" href="#pictures">See the Pictures</a>  </section>  <!-- ============ STORY ============ -->  <section class="section" id="story"> Page 5 of 10    <h2>The Story</h2>    <div class="rule"></div>    <p class="intro">A look at some of the scenes from Woody&rsquo;s Roundup. </p>    <div class="cards">      <div class="card">        <h3><span class="num">1.</span> The Canyon Jump</h3>        <p>Woody and Bullseye leap a canyon, and the screen goes black. When the color snaps back, Bullseye&rsquo;s hooves are barely on the edge as they race past a sign: &ldquo;This Way to the Old Abandoned Mine.&rdquo;</p>      </div>      <div class="card">        <h3><span class="num">2.</span> The Mine Rescue</h3>        <p>With a lit fuse climbing the barrel, Woody lassos a boulder and everyone pushes. A tiny bluebird lands on top and the boulder rolls away, just before the mine blasts open.</p>      </div>      <div class="card">        <h3><span class="num">3.</span> Campfire Song</h3>        <p>As night falls, a Pony Express rider rides up with a guitar for Woody. He sings the cowboy song while Jessie yodels in the background and the animals cuddle around.</p>      </div>      <div class="card">        <h3><span class="num">4.</span> Snake in My Boot!</h3>        <p>The next morning Woody screams, &ldquo;There is a snake in my boot!&rdquo; Jessie pulls out a garter snake, laughs, and the snake curls into a heart before slithering away.</p>      </div>      <div class="card">        <h3><span class="num">5.</span> New in Town</h3>        <p>Sheriff Woody welcomes Dr. Flick, a scientist, and then meets Ms. Pepper, the new school marm, whose friends call her Bow. Woody is smitten. </p>      </div>      <div class="card">        <h3><span class="num">6.</span> The Showdown</h3>        <p>Woody steps between two gunslingers about to draw, only to find twin brothers Biff and Bart Baker arguing over a card game. Woody settles it and names them his favorite deputies.</p>      </div>      <div class="card">        <h3><span class="num">7.</span> The Critter in Trouble</h3> Page 6 of 10        <p>Jessie yodels for help and a critter squeaks an alarm. Woody and Jessie ride Bullseye to a patch of quicksand and lasso a sinking wolf, who shakes wet sand all over them.</p>      </div>    </div>  </section>  <!-- ============ CHARACTERS ============ -->  <section class="band">    <div class="section" id="characters">      <h2>Meet the Characters</h2>      <div class="rule"></div>      <div class="chars">        <div class="char">          <div class="photo"><img src="images/woody.jpg" alt="Sheriff Woody" onerror="this.style.display='none'"></div>          <h3>Woody</h3><p>The sheriff</p>        </div>        <div class="char">          <div class="photo"><img src="images/jessie.jpg" alt="Jessie" onerror="this.style.display='none'"></div>          <h3>Jessie</h3><p>The yodeling cowgirl</p>        </div>        <div class="char">          <div class="photo"><img src="images/bullseye.jpg" alt="Bullseye" onerror="this.style.display='none'"></div>          <h3>Bullseye</h3><p>Woody&rsquo;s loyal horse</p>        </div>        <div class="char">          <div class="photo"><img src="images/stinky-pete.jpg" alt="Stinky Pete" onerror="this.style.display='none'"></div>          <h3>Stinky Pete</h3><p>The prospector</p>        </div>        <div class="char">          <div class="photo"><img src="images/bow.jpg" alt="Bow (Ms. Pepper)" onerror="this.style.display='none'"></div>          <h3>Bow</h3><p>Ms. Pepper, the new school marm</p>        </div>        <div class="char">          <div class="photo"><img src="images/dr-flick.jpg" alt="Dr. Flick" onerror="this.style.display='none'"></div>          <h3>Dr. Flick</h3><p>A scientist, not a medical man</p>        </div> Page 7 of 10        <div class="char">          <div class="photo"><img src="images/biff-and-bart.jpg" alt="Biff and Bart Baker" onerror="this.style.display='none'"></div>          <h3>Biff &amp; Bart</h3><p>The Baker twins</p>        </div>      </div>    </div>  </section>  <!-- ============ PICTURES ============ -->  <section class="section" id="pictures">    <h2>Pictures</h2>    <div class="rule"></div>    <p class="intro">Click any picture to see it full size. Pictures live in the <strong>images</strong> folder.</p>    <div class="gallery">      <figure>        <a href="images/scene-01.jpg"><div class="thumb"><img src="images/scene-01.jpg" alt="Picture 1" onerror="this.style.display='none'"></div></a>        <figcaption>The Canyon Jump</figcaption>      </figure>      <figure>        <a href="images/scene-02.jpg"><div class="thumb"><img src="images/scene-02.jpg" alt="Picture 2" onerror="this.style.display='none'"></div></a>        <figcaption>The Mine Rescue</figcaption>      </figure>      <figure>        <a href="images/scene-03.jpg"><div class="thumb"><img src="images/scene-03.jpg" alt="Picture 3" onerror="this.style.display='none'"></div></a>        <figcaption>Campfire Song</figcaption>      </figure>      <figure>        <a href="images/scene-04.jpg"><div class="thumb"><img src="images/scene-04.jpg" alt="Picture 4" onerror="this.style.display='none'"></div></a>        <figcaption>Snake in My Boot!</figcaption>      </figure>      <figure>        <a href="images/scene-05.jpg"><div class="thumb"><img src="images/scene-05.jpg" alt="Picture 5" Page 8 of 10onerror="this.style.display='none'"></div></a>        <figcaption>New in Town</figcaption>      </figure>      <figure>        <a href="images/scene-06.jpg"><div class="thumb"><img src="images/scene-06.jpg" alt="Picture 6" onerror="this.style.display='none'"></div></a>        <figcaption>The Showdown</figcaption>      </figure>      <!-- To add another picture, copy one <figure>...</figure> block and change the file name and caption -->    </div>  </section>  <!-- ============ MOVIES ============ -->  <section class="band">    <div class="section" id="movies">      <h2>Movies</h2>      <div class="rule"></div>      <p class="intro">Press play to watch. Videos live in the <strong>movies</strong> folder.</p>      <div class="videos">        <div class="video-card">          <video controls preload="metadata" poster="images/poster-01.jpg">            <source src="movies/movie-01.mp4" type="video/mp4">            Your browser does not support the video tag.          </video>          <div class="info">            <h3>Woody&rsquo;s Roundup &mdash; Opening Scene</h3>            <a href="movies/movie-01.mp4">Open video in its own window</a>          </div>        </div>        <div class="video-card">          <video controls preload="metadata" poster="images/poster-02.jpg">            <source src="movies/movie-02.mp4" type="video/mp4">            Your browser does not support the video tag.          </video>          <div class="info">            <h3>The Mine Rescue</h3>            <a href="movies/movie-02.mp4">Open video in its own window</a>          </div>        </div>        <div class="video-card"> Page 9 of 10<video controls preload="metadata" poster="images/poster-03.jpg"> <source src="movies/movie-03.mp4" type="video/mp4"> Your browser does not support the video tag. </video> <div class="info"> <h3>Campfire Song</h3> <a href="movies/movie-03.mp4">Open video in its own window</a> </div> </div> <!-- To add another movie, copy one <div class="video-card">...</div> block and change the file names and title --> </div> </div> </section> <!-- ============ FOOTER ============ --> <footer> <p><a href="../index.html">&larr; Back to the Main Site</a></p> <p>Woody&rsquo;s Roundup is a fan-made story project. Toy Story and its characters are the property of Disney and Pixar.</p> </footer> </body> </html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Woody&rsquo;s Roundup</title>
+  <style>
+    :root {
+      --sky: #2F8FD8;
+      --sky-light: #7CC4F5;
+      --navy: #0B2A4A;
+      --yellow: #FFD21F;
+      --red: #E5322D;
+      --brown: #7A4A21;
+      --cream: #FFF8E6;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
+      color: var(--navy);
+      background: #fff;
+      line-height: 1.6;
+    }
+    a { color: var(--sky); }
+    img, video { max-width: 100%; display: block; }
+
+    /* ---------- Header / Navigation ---------- */
+    header {
+      background: #fff;
+      border-bottom: 4px solid var(--yellow);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .nav {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .brand { font-weight: 900; font-size: 1.3rem; text-decoration: none; color: var(--navy); }
+    .brand span { color: var(--red); }
+    .nav ul { list-style: none; display: flex; gap: 22px; flex-wrap: wrap; }
+    .nav ul a {
+      text-decoration: none;
+      color: var(--navy);
+      font-weight: 700;
+      font-size: .85rem;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+    }
+    .nav ul a:hover { color: var(--red); }
+
+    /* ---------- Hero (blue sky and clouds wallpaper) ---------- */
+    .hero {
+      text-align: center;
+      color: #fff;
+      padding: 90px 20px 100px;
+      background:
+        radial-gradient(circle at 12% 28%, #fff 0 38px, transparent 39px),
+        radial-gradient(circle at 17% 24%, #fff 0 48px, transparent 49px),
+        radial-gradient(circle at 23% 29%, #fff 0 40px, transparent 41px),
+        radial-gradient(circle at 74% 66%, #fff 0 36px, transparent 37px),
+        radial-gradient(circle at 79% 61%, #fff 0 50px, transparent 51px),
+        radial-gradient(circle at 85% 67%, #fff 0 38px, transparent 39px),
+        linear-gradient(#2F8FD8, #7CC4F5);
+    }
+    .hero h1 {
+      font-size: clamp(2.4rem, 8vw, 4.8rem);
+      font-weight: 900;
+      color: var(--yellow);
+      text-shadow: 4px 4px 0 var(--brown);
+      line-height: 1.1;
+    }
+    .hero p { max-width: 640px; margin: 18px auto 28px; font-size: 1.15rem; text-shadow: 1px 1px 3px rgba(0,0,0,.35); }
+    .btn {
+      display: inline-block;
+      background: var(--red);
+      color: #fff;
+      padding: 12px 30px;
+      border-radius: 40px;
+      font-weight: 800;
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: .06em;
+      margin: 5px;
+      border: 3px solid #fff;
+    }
+    .btn:hover { background: var(--brown); }
+    .btn.alt { background: var(--yellow); color: var(--navy); }
+    .btn.alt:hover { background: #fff; }
+
+    /* ---------- Sections ---------- */
+    .section { max-width: 1100px; margin: 0 auto; padding: 60px 20px; scroll-margin-top: 70px; }
+    h2 { font-size: 2rem; text-align: center; color: var(--navy); }
+    .rule { width: 80px; height: 5px; background: var(--red); margin: 8px auto 28px; border-radius: 3px; }
+    .intro { text-align: center; max-width: 700px; margin: 0 auto 30px; }
+    .band { background: var(--cream); }
+
+    /* ---------- Story cards ---------- */
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+    .card {
+      background: var(--cream);
+      border-top: 6px solid var(--yellow);
+      border-radius: 16px;
+      padding: 20px;
+      box-shadow: 0 3px 10px rgba(11,42,74,.12);
+    }
+    .card h3 { color: var(--brown); margin-bottom: 6px; }
+    .card .num { color: var(--red); font-weight: 900; }
+
+    /* ---------- Characters ---------- */
+    .chars { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 24px; }
+    .char { text-align: center; }
+    .photo {
+      aspect-ratio: 1 / 1;
+      border-radius: 50%;
+      overflow: hidden;
+      background: var(--sky-light);
+      border: 4px solid var(--yellow);
+    }
+    .photo img { width: 100%; height: 100%; object-fit: cover; }
+    .char h3 { margin-top: 10px; }
+    .char p { font-size: .9rem; }
+
+    /* ---------- Pictures ---------- */
+    .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+    .gallery figure { background: #fff; border-radius: 14px; overflow: hidden; box-shadow: 0 3px 10px rgba(11,42,74,.15); }
+    .gallery .thumb { aspect-ratio: 4 / 3; background: var(--sky-light); }
+    .gallery img { width: 100%; height: 100%; object-fit: cover; }
+    .gallery figcaption { padding: 10px 14px; font-weight: 700; }
+
+    /* ---------- Movies ---------- */
+    .videos { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+    .video-card { background: #fff; border-radius: 16px; overflow: hidden; box-shadow: 0 3px 12px rgba(11,42,74,.18); }
+    .video-card video { width: 100%; background: #000; }
+    .video-card .info { padding: 14px 18px 18px; }
+    .video-card h3 { color: var(--brown); }
+    .video-card a { font-weight: 700; }
+
+    /* ---------- Footer ---------- */
+    footer { background: var(--navy); color: #fff; text-align: center; padding: 30px 20px; }
+    footer a { color: var(--yellow); font-weight: 700; }
+    footer p { margin: 6px 0; font-size: .9rem; }
+  </style>
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header>
+    <div class="nav">
+      <a class="brand" href="index.html">Woody&rsquo;s <span>Roundup</span></a>
+      <ul>
+        <li><a href="#story">Story</a></li>
+        <li><a href="#characters">Characters</a></li>
+        <li><a href="#pictures">Pictures</a></li>
+        <li><a href="#movies">Movies</a></li>
+        <!-- Change ../index.html to the address of your main site's home page -->
+        <li><a href="../index.html">&larr; Main Site</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <h1>Woody&rsquo;s Roundup</h1>
+    <p>Saddle up! Join Sheriff Woody, Jessie, Bullseye and the whole gang for a wild western adventure.</p>
+    <a class="btn" href="#movies">Watch the Movies</a>
+    <a class="btn alt" href="#pictures">See the Pictures</a>
+  </section>
+
+  <!-- ============ STORY ============ -->
+  <section class="section" id="story">
+    <h2>The Story</h2>
+    <div class="rule"></div>
+    <p class="intro">A look at some of the scenes from Woody&rsquo;s Roundup.</p>
+    <div class="cards">
+      <div class="card">
+        <h3><span class="num">1.</span> The Canyon Jump</h3>
+        <p>Woody and Bullseye leap a canyon, and the screen goes black. When the color snaps back, Bullseye&rsquo;s hooves are barely on the edge as they race past a sign: &ldquo;This Way to the Old Abandoned Mine.&rdquo;</p>
+      </div>
+      <div class="card">
+        <h3><span class="num">2.</span> The Mine Rescue</h3>
+        <p>With a lit fuse climbing the barrel, Woody lassos a boulder and everyone pushes. A tiny bluebird lands on top and the boulder rolls away, just before the mine blasts open.</p>
+      </div>
+      <div class="card">
+        <h3><span class="num">3.</span> Campfire Song</h3>
+        <p>As night falls, a Pony Express rider rides up with a guitar for Woody. He sings the cowboy song while Jessie yodels in the background and the animals cuddle around.</p>
+      </div>
+      <div class="card">
+        <h3><span class="num">4.</span> Snake in My Boot!</h3>
+        <p>The next morning Woody screams, &ldquo;There is a snake in my boot!&rdquo; Jessie pulls out a garter snake, laughs, and the snake curls into a heart before slithering away.</p>
+      </div>
+      <div class="card">
+        <h3><span class="num">5.</span> New in Town</h3>
+        <p>Sheriff Woody welcomes Dr. Flick, a scientist, and then meets Ms. Pepper, the new school marm, whose friends call her Bow. Woody is smitten.</p>
+      </div>
+      <div class="card">
+        <h3><span class="num">6.</span> The Showdown</h3>
+        <p>Woody steps between two gunslingers about to draw, only to find twin brothers Biff and Bart Baker arguing over a card game. Woody settles it and names them his favorite deputies.</p>
+      </div>
+      <div class="card">
+        <h3><span class="num">7.</span> The Critter in Trouble</h3>
+        <p>Jessie yodels for help and a critter squeaks an alarm. Woody and Jessie ride Bullseye to a patch of quicksand and lasso a sinking wolf, who shakes wet sand all over them.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CHARACTERS ============ -->
+  <section class="band">
+    <div class="section" id="characters">
+      <h2>Meet the Characters</h2>
+      <div class="rule"></div>
+      <div class="chars">
+        <div class="char">
+          <div class="photo"><img src="images/woody.jpg" alt="Sheriff Woody" onerror="this.style.display='none'"></div>
+          <h3>Woody</h3><p>The sheriff</p>
+        </div>
+        <div class="char">
+          <div class="photo"><img src="images/jessie.jpg" alt="Jessie" onerror="this.style.display='none'"></div>
+          <h3>Jessie</h3><p>The yodeling cowgirl</p>
+        </div>
+        <div class="char">
+          <div class="photo"><img src="images/bullseye.jpg" alt="Bullseye" onerror="this.style.display='none'"></div>
+          <h3>Bullseye</h3><p>Woody&rsquo;s loyal horse</p>
+        </div>
+        <div class="char">
+          <div class="photo"><img src="images/stinky-pete.jpg" alt="Stinky Pete" onerror="this.style.display='none'"></div>
+          <h3>Stinky Pete</h3><p>The prospector</p>
+        </div>
+        <div class="char">
+          <div class="photo"><img src="images/bow.jpg" alt="Bow (Ms. Pepper)" onerror="this.style.display='none'"></div>
+          <h3>Bow</h3><p>Ms. Pepper, the new school marm</p>
+        </div>
+        <div class="char">
+          <div class="photo"><img src="images/dr-flick.jpg" alt="Dr. Flick" onerror="this.style.display='none'"></div>
+          <h3>Dr. Flick</h3><p>A scientist, not a medical man</p>
+        </div>
+        <div class="char">
+          <div class="photo"><img src="images/biff-and-bart.jpg" alt="Biff and Bart Baker" onerror="this.style.display='none'"></div>
+          <h3>Biff &amp; Bart</h3><p>The Baker twins</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PICTURES ============ -->
+  <section class="section" id="pictures">
+    <h2>Pictures</h2>
+    <div class="rule"></div>
+    <p class="intro">Click any picture to see it full size. Pictures live in the <strong>images</strong> folder.</p>
+    <div class="gallery">
+      <figure>
+        <a href="images/scene-01.jpg"><div class="thumb"><img src="images/scene-01.jpg" alt="Picture 1" onerror="this.style.display='none'"></div></a>
+        <figcaption>The Canyon Jump</figcaption>
+      </figure>
+      <figure>
+        <a href="images/scene-02.jpg"><div class="thumb"><img src="images/scene-02.jpg" alt="Picture 2" onerror="this.style.display='none'"></div></a>
+        <figcaption>The Mine Rescue</figcaption>
+      </figure>
+      <figure>
+        <a href="images/scene-03.jpg"><div class="thumb"><img src="images/scene-03.jpg" alt="Picture 3" onerror="this.style.display='none'"></div></a>
+        <figcaption>Campfire Song</figcaption>
+      </figure>
+      <figure>
+        <a href="images/scene-04.jpg"><div class="thumb"><img src="images/scene-04.jpg" alt="Picture 4" onerror="this.style.display='none'"></div></a>
+        <figcaption>Snake in My Boot!</figcaption>
+      </figure>
+      <figure>
+        <a href="images/scene-05.jpg"><div class="thumb"><img src="images/scene-05.jpg" alt="Picture 5" onerror="this.style.display='none'"></div></a>
+        <figcaption>New in Town</figcaption>
+      </figure>
+      <figure>
+        <a href="images/scene-06.jpg"><div class="thumb"><img src="images/scene-06.jpg" alt="Picture 6" onerror="this.style.display='none'"></div></a>
+        <figcaption>The Showdown</figcaption>
+      </figure>
+      <!-- To add another picture, copy one <figure>...</figure> block and change the file name and caption -->
+    </div>
+  </section>
+
+  <!-- ============ MOVIES ============ -->
+  <section class="band">
+    <div class="section" id="movies">
+      <h2>Movies</h2>
+      <div class="rule"></div>
+      <p class="intro">Press play to watch. Videos live in the <strong>movies</strong> folder.</p>
+      <div class="videos">
+        <div class="video-card">
+          <video controls preload="metadata" poster="images/poster-01.jpg">
+            <source src="movies/movie-01.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <div class="info">
+            <h3>Woody&rsquo;s Roundup &mdash; Opening Scene</h3>
+            <a href="movies/movie-01.mp4">Open video in its own window</a>
+          </div>
+        </div>
+        <div class="video-card">
+          <video controls preload="metadata" poster="images/poster-02.jpg">
+            <source src="movies/movie-02.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <div class="info">
+            <h3>The Mine Rescue</h3>
+            <a href="movies/movie-02.mp4">Open video in its own window</a>
+          </div>
+        </div>
+        <div class="video-card">
+          <video controls preload="metadata" poster="images/poster-03.jpg">
+            <source src="movies/movie-03.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <div class="info">
+            <h3>Campfire Song</h3>
+            <a href="movies/movie-03.mp4">Open video in its own window</a>
+          </div>
+        </div>
+        <!-- To add another movie, copy one <div class="video-card">...</div> block and change the file names and title -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer>
+    <p><a href="../index.html">&larr; Back to the Main Site</a></p>
+    <p>Woody&rsquo;s Roundup is a fan-made story project. Toy Story and its characters are the property of Disney and Pixar.</p>
+  </footer>
+
+</body>
+</html>
